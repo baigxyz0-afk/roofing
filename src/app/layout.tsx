@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Fraunces, Public_Sans } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import { site } from "@/content/site";
 import { siteGraph, graph } from "@/lib/schema";
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     google: site.googleVerification ?? undefined,
     other: site.bingVerification ? { "msvalidate.01": site.bingVerification } : undefined,
   },
+  other: { "google-adsense-account": "ca-pub-5533075534973171" },
   formatDetection: { telephone: false },
 };
 
@@ -34,6 +36,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en-US" className={`${fraunces.variable} ${publicSans.variable}`}>
       <body>
+        <Script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5533075534973171"
+          strategy="beforeInteractive"
+          crossOrigin="anonymous"
+        />
         <JsonLd data={graph(siteGraph())} />
         {children}
         <Tracking gtmId={site.gtmId} />
