@@ -4,6 +4,11 @@ import { routes } from "./routes";
 
 // Contextual internal links: topic -> owning page, first mention only, no self-links, capped per page.
 const TOPICS: [RegExp, string][] = [
+  [/\broof repair cost\b/i, routes.guide("roof-repair-cost-factors")],
+  [/\bleak repair cost\b/i, routes.guide("roof-leak-repair-cost-factors")],
+  [/\bmetal roof cost\b/i, routes.guide("metal-roof-cost-factors")],
+  [/\bstorm damage (?:roof )?repair cost\b/i, routes.guide("storm-damage-roof-repair-cost-factors")],
+  [/\bmetal roof vs\.? shingles\b/i, routes.guide("metal-roof-vs-shingles")],
   [/\bpipe boots?\b|\bvent boots?\b/i, routes.service("roof-leak-repair")],
   [/\btarps?\b|\btarping\b/i, routes.service("emergency-roof-repair")],
   [/\bhail\b/i, routes.service("hail-damage-roof-repair")],

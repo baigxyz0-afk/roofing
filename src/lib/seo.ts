@@ -12,7 +12,7 @@ type Opts = {
 
 const MAX = 62;
 
-export function buildSeoTitle(base: string, hooks: string[] = ["Free Estimates", "Fast Local Pros", "Free Quotes", "Local Pros"]): string {
+export function buildSeoTitle(base: string, hooks: string[] = ["Compare Local Quotes", "Local Contractors", "Compare Quotes", "Local Pros"]): string {
   for (const hook of hooks) {
     const candidate = `${base} | ${hook}`;
     if (candidate.length <= 60) return candidate;
