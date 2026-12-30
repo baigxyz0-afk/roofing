@@ -14,7 +14,7 @@ import { CtaBand } from "@/components/CtaBand";
 
 const title = "Local Roofing Contractors by State | Ridgewise Roofing";
 const description =
-  "Find licensed, insured local roofing contractors in all 50 states and D.C. Expert leak repairs, storm damage restoration & roof replacements. Free quotes!";
+  "Find independent local roofing contractors in all 50 states and D.C. Leak repairs, storm damage help & roof replacements. Compare local quotes.";
 const path = routes.locations();
 
 export const metadata = pageMeta({ title, description, path });
