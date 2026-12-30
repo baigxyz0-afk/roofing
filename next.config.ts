@@ -9,6 +9,14 @@ const config: NextConfig = {
   images: { formats: ["image/avif", "image/webp"], deviceSizes: [390, 640, 828, 1080, 1280, 1600] },
   async redirects() {
     return [
+      {
+        // Apex -> www (canonical host). If this does not fire on Cloudflare
+        // Workers, use a Cloudflare Redirect Rule for the apex host instead.
+        source: "/:path*",
+        has: [{ type: "host", value: "ridgewiseroofing.com" }],
+        destination: "https://www.ridgewiseroofing.com/:path*",
+        permanent: true,
+      },
       ...redirects,
     ];
   },
