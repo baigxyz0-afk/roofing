@@ -10,9 +10,9 @@ import { JsonLd, ServiceCard } from "@/components/ui";
 import { Icon } from "@/components/icons";
 import { CtaBand } from "@/components/CtaBand";
 
-const title = "Roofing Services Near You | Free Estimates & Fast Pros";
+const title = "Roofing Services Near You | Compare Local Quotes";
 const description =
-  "Need professional roofing services near you? Connect with licensed, insured local roofers for leaks, storm damage & full replacements. Free estimates!";
+  "Need roofing services near you? Connect with independent local roofers for leaks, storm damage & full replacements. Compare local quotes.";
 const path = routes.services();
 
 export const metadata = pageMeta({ title, description, path });
