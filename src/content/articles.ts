@@ -649,9 +649,454 @@ export const articles: Article[] = [
       { q: "Is the cheapest quote a bad sign?", a: "Not necessarily, but check what's left out: reused flashing, no drip edge, no ice barrier where code requires it, or a short workmanship warranty." },
     ],
     services: ["roof-replacement", "asphalt-shingle-roofing", "metal-roofing"],
-    relatedArticles: ["repair-or-replace-roof", "are-class-4-shingles-worth-it"],
+    relatedArticles: ["roof-repair-cost-factors", "metal-roof-cost-factors", "metal-roof-vs-shingles"],
     published: P,
-    updated: P,
+    updated: "2026-12-30",
+    reviewedBy: null,
+  },
+  {
+    slug: "roof-repair-cost-factors",
+    title: "What decides the cost of a roof repair",
+    seoTitle: "Roof Repair Cost Factors: What Sets the Price",
+    metaDescription:
+      "Roof repair cost is set by the cause, repair size, pitch, access, decking, shingle matching and timing. How to compare itemized repair quotes line by line.",
+    category: "Cost",
+    status: "PUBLISHED",
+    answer:
+      "A roof repair quote is set by what actually failed, how much of the roof is involved, pitch and access, whether the decking underneath is sound, how closely new shingles can match the old ones, and how urgent the job is. Small, contained fixes such as a pipe boot or a few shingles sit at the lower end of the range; repairs that open up decking, flashing systems or whole slopes sit higher. Each contractor sets its own price, so the reliable comparison is an itemized written quote after an inspection, not a number quoted sight unseen.",
+    sections: [
+      {
+        heading: "Start with the cause, not the symptom",
+        body: [
+          "Most repair quotes go wrong before anyone climbs a ladder, because the homeowner is pricing the symptom (a ceiling stain, a drip in the hallway) while the roofer has to price the cause. Water rarely drips straight down from where it enters. It runs along decking, rafters and insulation, so a stain can sit several feet from the failed pipe boot, lifted shingle edge or cracked flashing that let it in. That is why a credible quote starts with an inspection of the roof surface and the attic underside, and why two quotes for the same stain can describe completely different work.",
+          "The cause also decides the size of the job. Resealing a boot is a small, contained repair. Replacing step flashing along a chimney means removing shingles course by course up the slope, fitting new metal, and re-laying the field. Both can present as the same drip. When you compare quotes, compare the diagnosed cause first: if one contractor names a boot and another names flashing, you are not looking at two prices for one job, you are looking at two different jobs. Our [roof leak repair cost factors](/resources/roof-leak-repair-cost-factors/) guide breaks down the common leak causes one by one.",
+        ],
+      },
+      {
+        heading: "The factors that move a repair quote",
+        body: ["Roughly in order of impact, these are the drivers a roofer is pricing:"],
+        list: [
+          "Scope of the failure: a single boot, vent or a handful of shingles is the smallest job; a valley, chimney flashing system or a whole slope section is a different category of work.",
+          "Decking condition: if water has softened the plywood or boards under the repair, that section has to be cut out and replaced before new roofing goes on. Decking is the most common reason a repair grows once it is opened up.",
+          "Pitch and height: steep roofs need roof jacks, harnesses and slower movement, and two- or three-story access adds ladder and material-handling time to every step.",
+          "Access around the house: tight side yards, fences, landscaping, solar panels and skylights all slow the work and can require extra protection or removal and refitting.",
+          "Material matching: architectural shingles in a current color are easy to match closely. Discontinued colors, designer profiles, tile and metal panels take longer to source, and a poor match may mean replacing a larger, visible section.",
+          "Roof age and brittleness: on an older roof, lifting surrounding shingles to make a repair can crack them, so the repair area often has to grow to reach sound material.",
+          "Urgency and season: emergency tarping during a storm, after-hours attendance and peak-season demand after hail or hurricane events all price differently from a scheduled repair in a quiet month.",
+          "Permits and code items: most small repairs need no permit, but larger sections, structural decking work or work in strict jurisdictions can trigger one, and the contractor should say so in the quote.",
+        ],
+      },
+      {
+        heading: "A relative ladder: smaller to larger repairs",
+        body: [
+          "Without attaching figures, repairs sort into a fairly consistent order. At the lower end are single-component fixes: a cracked pipe boot, a resealed vent, a few replaced shingles, a resealed flashing joint. In the middle sit section repairs: a run of step flashing, a valley section, a skylight flashing kit, a patch of decking with new underlayment and shingles over it. Higher still are slope-level jobs: stripping and re-laying a large area, structural decking replacement, or repairs on tile, slate and standing seam metal, where the material itself and the specialist labor both cost more than asphalt work. If a quote for a boot replacement reads like a slope-level job, or a valley rebuild reads like a boot job, ask what is included and what is missing.",
+          "That ladder is also your sense-check against pressure. A repair that keeps growing in conversation, from a boot to a slope to a full replacement, without photos showing why, deserves a second inspection. Conversely, a very cheap quote for a flashing system often means sealant smeared over the joint rather than metal replaced, which hides the cause and fails early. Sealant has a place in roofing, but as a finish on a correct repair, not as the repair itself.",
+        ],
+      },
+      {
+        heading: "Why quotes for the same roof differ",
+        body: [
+          "Homeowners often assume the spread between quotes is mostly margin. In practice it is mostly scope. One roofer prices resealing, another prices replacement. One includes decking allowance, another excludes it and will charge extra if the deck is soft. One replaces the boot and the surrounding shingles, another reuses shingles that have already been lifted once. One carries the insurance and licensing your state requires and prices that overhead in; another may not. None of that is visible in a single total, which is why the total is the least useful number on the page.",
+          "Ask every contractor to itemize the same things: the diagnosed cause with photos, exactly what will be removed and replaced, the materials by name, what happens if decking is damaged, how the repair ties into the surrounding roof, cleanup, and the workmanship warranty in writing. When the scopes match, prices usually move much closer together, and the remaining difference is a fair reflection of labor, overhead and warranty. When a contractor will not itemize, that is information too.",
+        ],
+      },
+      {
+        heading: "Repair now or replace soon: the cost crossover",
+        body: [
+          "At some point a repair stops being good value, and an honest roofer will say so. The signals are a roof near the end of its expected life, shingles that are brittle or losing granules across every slope, repeated leaks in different places, and damage spread widely enough that each repair disturbs the next weak area. Paying for a large repair on a roof you will replace within a season or two is money that cannot be recovered. Our [repair or replace](/resources/repair-or-replace-roof/) guide walks through that decision, and the [roof replacement cost factors](/resources/roof-replacement-cost-factors/) guide explains what sets a replacement quote if you go that way.",
+          "The reverse mistake is replacing a roof that only needed a contained repair. A sound roof with one failed boot or one flashing joint does not need a tear-off, and a contractor who jumps straight to replacement without showing widespread failure is selling, not diagnosing. Photos of the whole roof, not just the damaged corner, are what separate the two situations.",
+        ],
+      },
+      {
+        heading: "How to get a quote you can compare",
+        body: ["A short checklist keeps every contractor pricing the same job:"],
+        list: [
+          "Inspection first, quote second: roof surface and attic, with dated photos of the cause.",
+          "Written scope: what is removed, what is replaced, and with which named materials.",
+          "Decking terms stated before work starts, so a soft section is not a surprise negotiation mid-job.",
+          "How the repair integrates with surrounding shingles, underlayment and flashing.",
+          "Cleanup and disposal of removed material included or stated.",
+          "Workmanship warranty length and what it covers, in writing.",
+          "License or registration and liability insurance proof for your state, shown before work begins.",
+          "Payment terms that do not require paying in full before the repair is done.",
+        ],
+      },
+      {
+        heading: "Getting connected with a local roofer",
+        body: [
+          "Ridgewise Roofing is a referral service: we do not perform roofing work, and the independent contractors in our network set their own prices and terms. Call (888) 856-2240 or send a request with your ZIP code and a description of the problem, and we will connect you with an independent local [roof repair](/roofing-services/roof-repair/) contractor who can inspect, photograph the cause and quote the repair in writing. If water is actively coming in, say so on the call so the contractor knows tarping may be needed first; see [emergency roof repair](/roofing-services/roof-repair/emergency-roof-repair/) for what that visit involves.",
+        ],
+      },
+    ],
+    whenToCall: [
+      "Water is dripping or a ceiling stain is growing after rain.",
+      "Shingles, ridge caps or flashing pieces are on the ground after wind.",
+      "A repair quote arrived without an inspection or photos of the cause.",
+      "Quotes for the same problem describe completely different work.",
+      "The roof is older and you want an honest repair-versus-replace view.",
+    ],
+    faqs: [
+      { q: "Why don't you list roof repair prices?", a: "Because the same symptom can be a boot, a flashing system or soft decking, and each contractor sets its own price by region, pitch and scope. A published range would mislead more than it helps; an itemized quote after inspection is the reliable figure." },
+      { q: "Is the cheapest repair quote a bad sign?", a: "Not always, but check the scope. Cheap quotes often mean sealant over a joint instead of replaced metal, reused shingles, no decking terms, or no workmanship warranty. Compare itemized scopes, not totals." },
+      { q: "Can a roofer quote a repair over the phone?", a: "Only as a rough conversation. A firm price needs the cause found and photographed, the decking checked and the pitch and access seen. Be cautious with a fixed price given sight unseen." },
+      { q: "What if the decking is damaged under the repair?", a: "The soft section is cut out and replaced before new roofing goes on. Good quotes state the decking terms upfront so the change is agreed before the roof is opened, not negotiated during the job." },
+      { q: "Does homeowners insurance pay for roof repairs?", a: "Policies generally respond to sudden events such as wind, hail or a fallen limb, not wear and age. If a storm caused the damage, photograph everything and read our storm damage cost factors guide before filing." },
+    ],
+    services: ["roof-repair", "roof-leak-repair", "roof-inspection"],
+    relatedArticles: ["roof-leak-repair-cost-factors", "repair-or-replace-roof", "roof-replacement-cost-factors"],
+    published: "2026-12-30",
+    updated: "2026-12-30",
+    reviewedBy: null,
+  },
+  {
+    slug: "roof-leak-repair-cost-factors",
+    title: "What decides the cost of fixing a roof leak",
+    seoTitle: "Roof Leak Repair Cost Factors by Cause",
+    metaDescription:
+      "Leak repair cost depends on the cause: pipe boots, flashing, valleys, skylights or decking. What each fix involves and how to compare leak repair quotes.",
+    category: "Cost",
+    status: "PUBLISHED",
+    answer:
+      "The cost of fixing a roof leak is decided mainly by the cause. A cracked pipe boot or a resealed vent is a small, contained job. Failed chimney or wall flashing, a worn valley, a skylight flashing kit or soft decking each involve removing and re-laying sections of roof, and price accordingly. Pitch, access, interior damage and urgency move the quote further. Because the stain rarely sits under the entry point, the inspection that finds the true cause is what makes any quote meaningful.",
+    sections: [
+      {
+        heading: "Why the cause sets the price",
+        body: [
+          "A leak is a symptom with a short list of usual causes, and each cause is a different job with different materials and labor. Homeowners naturally ask what a leak costs to fix, but roofers price boots, flashing, valleys and decking. Until someone has traced the water path, any figure is a guess, and guesses tend to be wrong in the direction that suits the person guessing. A careful inspection checks the roof surface above and around the stain, the flashing and penetrations uphill of it, and the attic underside, where wet decking, dark trails and soaked insulation show the route water actually took.",
+          "Conditions narrow the cause before anyone climbs up. Leaks only in wind-driven rain point to flashing, lifted shingle edges or vent boots that stay dry in straight-down rain. Leaks during winter thaws in snowy states are often ice dams backing water under shingles. A stain that grows in every rain, in the same place, with a vent pipe or chimney uphill, has an obvious first suspect. Tell the roofer the pattern; it shortens the diagnosis and keeps the quote honest. If water is coming in right now, our [roof leaking what to do](/resources/roof-leaking-what-to-do/) guide covers the first hour.",
+        ],
+      },
+      {
+        heading: "Leak causes, from smaller to larger jobs",
+        body: ["In rough order of job size, the common causes price like this:"],
+        list: [
+          "Pipe boots and vent flashings: the rubber collar around a plumbing vent cracks with sun and age. Replacing the boot and the shingles around it is one of the smallest roof repairs, and one of the most common leak fixes.",
+          "Exposed fasteners and sealant joints: backed-out nails, cracked sealant on ridge caps or vents. Small work, but worth checking the surrounding area for the same aging.",
+          "Step and counterflashing at walls and chimneys: the metal system where a slope meets a vertical surface. Proper repair means removing shingles course by course, replacing or refitting metal, and re-laying the field. Sealant over the joint is a temporary patch, not the fix.",
+          "Valleys: the channel where two slopes meet carries the most water on the roof. A failed valley lining or worn valley shingles means stripping both sides of the valley and rebuilding it, a mid-to-larger repair.",
+          "Skylight flashing kits: leaks at skylight corners usually need the flashing kit replaced and shingles re-laid around the unit, sometimes the unit itself if seals have failed.",
+          "Soft or rotted decking: where a long-running leak has damaged the wood, the section is cut out and replaced, with new underlayment and shingles over it. The longer a leak runs, the more likely this item joins the quote.",
+          "Widespread shingle failure: brittle, curling or granule-bare shingles leaking in several places is no longer a leak repair; it is a roof at the end of its life, and replacement pricing applies.",
+        ],
+      },
+      {
+        heading: "The other factors in a leak quote",
+        body: [
+          "Pitch and access apply to leak work exactly as they do to any repair: steep, high or obstructed roofs take longer and need more safety equipment. Interior scope matters too. The roofer fixes the roof; wet insulation, stained drywall and any mold growth inside are separate work, sometimes by a different trade, and should not be silently bundled into or excluded from the conversation. Ask what the quote covers above the ceiling and what it does not.",
+          "Urgency changes pricing because it changes scheduling. Emergency tarping during a storm, then a return visit to repair properly once the roof is dry, is two attendances and prices as such. A leak that can wait for a dry, scheduled visit is one. Neither is unreasonable; what matters is that the quote says which you are buying. Tarping buys time and prevents further interior damage, and keeping the receipt matters if an insurance claim follows, since reasonable steps to prevent further damage are often reimbursed on covered claims.",
+        ],
+      },
+      {
+        heading: "Temporary patches versus permanent repairs",
+        body: [
+          "There is a real place for a temporary patch: stopping water tonight, ahead of a proper repair in dry weather. The problem is patches sold as repairs. Roofing cement smeared over shingles in the rain does not stick properly, traps moisture, and hides the cause from the next inspection. Interior sealant on a ceiling stain does nothing to the roof at all. If a quote is mostly sealant, ask what component is actually being replaced, and get the answer in writing.",
+          "A permanent repair replaces the failed component and integrates it with the surrounding roof: new boot with shingles correctly lapped over its flange, new flashing metal woven into the courses, new valley lining under re-laid shingles. That integration is the labor you are paying for, and it is why a correct flashing repair costs more than a tube of sealant and lasts years longer.",
+        ],
+      },
+      {
+        heading: "When a leak means insurance, and when it does not",
+        body: [
+          "Homeowners policies generally respond to sudden, accidental events: wind lifting shingles, hail damage, a limb through the deck. They generally do not pay for wear, age or a boot that cracked after years of sun. Filing a claim for a maintenance leak can cost more in deductible and record than the repair itself, while failing to document a genuine storm loss can weaken a valid claim. Photograph the ceiling, the attic and anything visible from the ground, note the date and weather, and read [how roof insurance claims work](/resources/how-roof-insurance-claims-work/) before deciding. Our [storm damage roof repair cost factors](/resources/storm-damage-roof-repair-cost-factors/) guide covers the storm side in detail.",
+        ],
+      },
+      {
+        heading: "Comparing leak repair quotes",
+        body: ["Ask every contractor the same questions:"],
+        list: [
+          "What is the cause, and can you show me photos of it?",
+          "What exactly will be removed and replaced, with which materials?",
+          "Is decking sound, and what are the terms if it is not?",
+          "Is this a permanent repair or a temporary patch, and what warranty backs it?",
+          "What is excluded: interior drywall, insulation, painting?",
+          "License or registration and liability insurance proof for your state, before work begins.",
+        ],
+      },
+      {
+        heading: "Getting connected with a local roofer",
+        body: [
+          "Ridgewise Roofing is a referral service: we do not perform roofing work, and independent contractors in our network set their own prices and terms. Call (888) 856-2240 or send a request with your ZIP code, and we will connect you with an independent local [roof leak repair](/roofing-services/roof-repair/roof-leak-repair/) contractor who can trace the cause and quote the fix in writing. For the wider picture on repair pricing, see [roof repair cost factors](/resources/roof-repair-cost-factors/); if the leak is active and severe, [emergency roof repair](/roofing-services/roof-repair/emergency-roof-repair/) explains tarping and first attendance.",
+        ],
+      },
+    ],
+    whenToCall: [
+      "Water is actively dripping or a stain is spreading.",
+      "The leak returns with wind-driven rain or every thaw.",
+      "A previous patch has failed or the cause was never named.",
+      "There is a musty smell, sagging drywall or visible mold near the stain.",
+      "Storm damage is suspected and documentation is needed for insurance.",
+    ],
+    faqs: [
+      { q: "Why can't a roofer price my leak over the phone?", a: "Because the stain does not reveal the cause. A boot, flashing, valley and decking are different jobs at different prices, and only an inspection of the roof and attic shows which one you have." },
+      { q: "Is a sealant patch ever the right fix?", a: "As a temporary measure to stop water before a proper repair, yes. As the permanent repair for failed flashing or a cracked boot, no: the failed component needs replacing and integrating with the surrounding shingles." },
+      { q: "Will fixing the leak fix my ceiling stain?", a: "No. The roofer stops water at the roof. Wet insulation, drywall repair and painting are interior work, quoted separately once everything is dry." },
+      { q: "My roof only leaks in heavy wind. Why?", a: "Wind pushes water sideways and uphill under lifted shingle edges, flashing and vent boots that shed straight-down rain fine. That pattern points the inspection at flashing and penetrations first." },
+      { q: "Should I file an insurance claim for a leak?", a: "If a sudden storm event caused it, document everything and consider it. If it is age and wear, such as a cracked boot, it is normally maintenance and filing rarely helps. The deductible comparison decides most cases." },
+    ],
+    services: ["roof-leak-repair", "emergency-roof-repair", "flashing-chimney-repair"],
+    relatedArticles: ["roof-repair-cost-factors", "roof-leaking-what-to-do", "storm-damage-roof-repair-cost-factors"],
+    published: "2026-12-30",
+    updated: "2026-12-30",
+    reviewedBy: null,
+  },
+  {
+    slug: "metal-roof-cost-factors",
+    title: "What decides the cost of a metal roof",
+    seoTitle: "Metal Roof Cost Factors: What Sets the Price",
+    metaDescription:
+      "Metal roof cost is set by panel type, gauge, finish, roof complexity, tear-off, decking and trim work. Corrugated vs standing seam vs metal shingles compared.",
+    category: "Cost",
+    status: "PUBLISHED",
+    answer:
+      "A metal roof quote is set by the panel system chosen, metal gauge and finish, roof size and complexity, whether the old roof is torn off or covered, decking and underlayment scope, and the amount of trim, flashing and penetration work. Exposed-fastener corrugated or ribbed panels sit at the lower end of metal pricing; standing seam systems sit higher; metal shingles and premium finishes sit higher still. Metal costs more upfront than architectural shingles and is bought for service life, so compare itemized quotes on specification, not just totals.",
+    sections: [
+      {
+        heading: "The panel system is the biggest single driver",
+        body: [
+          "Metal roofing is not one product. Exposed-fastener panels, the corrugated and ribbed profiles screwed through the face of the panel, are the simplest to manufacture and install, and price at the lower end of metal. Their screws and washers are a maintenance item over the life of the roof, since washers age and fasteners can back out with thermal movement. Standing seam systems hide the fasteners under raised seams, allow panels to move with temperature, and demand more precise fabrication and installation; they sit noticeably higher. Metal shingles, shakes and tile profiles are formed to imitate other materials, involve many more pieces and trim details, and generally sit at the top of the residential metal range.",
+          "Within each system, gauge and finish move the price. Thicker steel costs more and resists denting better. Paint systems range from basic polyester to premium fluoropolymer finishes with longer fade and chalk warranties, and coastal or high-UV environments justify the better finish. Aluminum costs more than steel and earns it where salt air would corrode steel; copper and zinc are architectural materials priced in a different league entirely. A quote that just says metal roof, without profile, gauge and finish named, cannot be compared with anything.",
+        ],
+      },
+      {
+        heading: "Roof size, pitch and complexity",
+        body: [
+          "Like every roof, metal is priced largely by area, in squares of 100 square feet, but complexity bites harder with metal than with shingles. Shingles are small and forgiving around dormers, valleys and hips. Metal panels are long and stiff: every valley, hip, dormer cheek and chimney needs formed trim pieces, careful cutting and sealed joints, and waste rises on cut-up roofs. A simple gable roof is the most economical shape for metal; a steep, multi-plane roof with several dormers can carry a substantially higher price per square for the same panel.",
+          "Pitch matters at both ends. Very low slopes need specific panel types and seam sealing to stay watertight, and some profiles are not rated for them at all. Steep slopes slow installation and add safety equipment. Access, height and obstructions such as solar arrays add handling time, and removing and refitting solar is its own line item that should appear in the quote rather than surprise you later.",
+        ],
+      },
+      {
+        heading: "Tear-off, decking and what goes under the metal",
+        body: [
+          "Whether the existing roof comes off is a major fork in the quote. Installing metal over a single sound layer of shingles, with proper underlayment and sometimes battens, avoids tear-off and disposal cost. Tearing off to the deck allows inspection and repair of the wood, a cleaner substrate and often a better warranty position, at higher cost. Local code may limit layers or require tear-off regardless. Neither answer is automatically right; what matters is that the quote states which is included and why, and that soft decking found during the work has agreed terms.",
+          "Underlayment choice matters more under metal than many homeowners expect, because metal roofs can see condensation on their underside in some climates. High-temperature underlayments are specified for metal applications, and ice barrier at eaves and valleys is code in cold states. Ventilation design, ridge vent details and how penetrations such as vents, boots and skylights are flashed with metal-compatible components all belong in the specification. Reusing old plastic boots against a roof meant to last decades is false economy; ask what penetration flashings are included.",
+        ],
+      },
+      {
+        heading: "Trim, flashing and the details that separate quotes",
+        body: [
+          "A metal roof is a system of panels plus everything that finishes its edges: eave and rake trim, ridge caps, valley metal, hip caps, chimney and wall flashing, and closures that keep wind-driven rain and pests out of panel ribs. Two quotes for the same panel can differ mainly here, in how much is custom-formed on site versus pre-formed, and how carefully transitions are detailed. Snow country adds snow guards to protect entries and walkways; hurricane coasts add enhanced fastening patterns and wind-uplift requirements that change both material and labor.",
+          "Warranties need reading rather than assuming. Paint warranties cover fade and chalk within stated limits; substrate warranties cover perforation; workmanship warranties come from the installer and vary widely. A long paint warranty on a poorly detailed roof still leaks at the details. Ask for the warranty documents for the exact panel and finish quoted, and the installer's workmanship terms in writing.",
+        ],
+      },
+      {
+        heading: "Where metal sits against other materials",
+        body: [
+          "On upfront price, metal sits above architectural asphalt shingles, roughly alongside or above designer and Class 4 shingles depending on system, and below natural slate and most clay tile work. The economic case for metal is service life and low maintenance over that life, not first cost, which is why the comparison that matters is cost over the years you expect to own the home. Our [metal roof vs shingles](/resources/metal-roof-vs-shingles/) guide works through lifespan, maintenance, noise, hail and resale considerations side by side, and [roof replacement cost factors](/resources/roof-replacement-cost-factors/) covers the shared drivers of any re-roof.",
+        ],
+      },
+      {
+        heading: "Comparing metal roof quotes",
+        body: ["Insist on the same specification from every contractor:"],
+        list: [
+          "Panel profile and system: exposed-fastener, standing seam or metal shingle, named exactly.",
+          "Metal type and gauge, and the paint finish with its warranty terms.",
+          "Tear-off or overlay, number of existing layers, and decking terms.",
+          "Underlayment type, ice barrier scope and ventilation plan.",
+          "Trim and flashing scope: valleys, hips, ridge, chimneys, walls, penetrations and closures.",
+          "Snow guards or enhanced wind fastening where your climate requires them.",
+          "Workmanship warranty in writing, and who honors it.",
+          "License or registration and liability insurance proof for your state.",
+        ],
+      },
+      {
+        heading: "Getting connected with a local metal roofer",
+        body: [
+          "Ridgewise Roofing is a referral service: we do not perform roofing work, and independent contractors in our network set their own prices and terms. Call (888) 856-2240 or send a request with your ZIP code, and we will connect you with an independent local [metal roofing](/roofing-services/roof-replacement/metal-roofing/) contractor who can measure the roof, specify a panel system and quote it item by item. If you are still deciding between materials, read [metal roof vs shingles](/resources/metal-roof-vs-shingles/) first so the quotes you request are for the roof you actually want.",
+        ],
+      },
+    ],
+    whenToCall: [
+      "You want metal specified and quoted against a shingle option.",
+      "Quotes name different panel systems and cannot be compared.",
+      "The existing roof is near replacement and you are weighing lifespan.",
+      "Coastal, snow or high-wind requirements affect the specification.",
+      "An existing metal roof leaks at seams, fasteners or flashing.",
+    ],
+    faqs: [
+      { q: "Why is standing seam priced higher than corrugated?", a: "The fasteners are concealed, panels are formed and seamed with more precision, trim work is more involved, and installation is slower and more skill-dependent. You are paying for the system and the labor, not just the steel." },
+      { q: "Can metal go over my existing shingles?", a: "Often yes, over a single sound layer with correct underlayment, where code allows. Tear-off costs more but exposes decking for inspection. The quote should state which is included and why." },
+      { q: "Does a metal roof need maintenance?", a: "Less than most roofs, but not none. Exposed-fastener systems need washer and screw attention over time, sealant joints age, and debris in valleys should be cleared. Standing seam reduces the fastener issue considerably." },
+      { q: "Is metal louder in rain than shingles?", a: "On a solid deck with underlayment and attic insulation, interior rain noise is comparable to other roofs. The loud reputation comes from metal over open framing, as on barns and porches." },
+      { q: "How long does a metal roof last?", a: "Properly specified and installed metal systems are bought for multi-decade service, well beyond a typical asphalt shingle cycle. Finish, gauge, climate and detailing decide where in that range a given roof lands." },
+    ],
+    services: ["metal-roofing", "roof-replacement", "asphalt-shingle-roofing"],
+    relatedArticles: ["metal-roof-vs-shingles", "roof-replacement-cost-factors", "how-long-does-a-roof-last"],
+    published: "2026-12-30",
+    updated: "2026-12-30",
+    reviewedBy: null,
+  },
+  {
+    slug: "storm-damage-roof-repair-cost-factors",
+    title: "What decides the cost of storm damage roof repair",
+    seoTitle: "Storm Damage Roof Repair Cost Factors",
+    metaDescription:
+      "Storm roof repair cost is set by damage type and spread, tarping, decking, material matching and insurance scope. First steps and how to compare quotes.",
+    category: "Cost",
+    status: "PUBLISHED",
+    answer:
+      "Storm damage repair cost is set by what the storm actually did: lifted or missing shingles, hail bruising, wind-creased tabs, fallen limbs, damaged decking and flashing, and how widely the damage is spread. Emergency tarping, material matching on an older roof, post-storm demand and whether the scope is a repair or a full replacement move the quote further. Documentation matters as much as pricing, because where insurance is involved, the agreed scope decides what gets paid for.",
+    sections: [
+      {
+        heading: "The first 48 hours decide a lot of the cost",
+        body: [
+          "Storm repair pricing starts before any quote, with how quickly the roof is made weather-tight. An open slope or a limb hole left through the next rain turns a roofing job into interior damage, wet insulation and possible mold, none of which the roofer's quote covers. Emergency tarping, correctly installed over the ridge and secured with battens so wind cannot peel it, is the standard first step, and it is priced as its own attendance. Keep the receipt: on covered claims, reasonable steps to prevent further damage are often reimbursed.",
+          "Documentation in the same window protects the insurance side. Photograph every slope you can see from the ground, shingles and debris in the yard, dented gutters and vents, interior stains, and anything that fell. Note the date, time and what the weather did. Do not climb onto a storm-damaged roof to get better pictures; a contractor's inspection photos will do that safely. Our [roof checklist after a hurricane](/resources/roof-checklist-after-hurricane/) covers the sequence in detail, and [roof leaking what to do](/resources/roof-leaking-what-to-do/) covers active water inside.",
+        ],
+      },
+      {
+        heading: "Damage type and spread set the scope",
+        body: ["Storms produce a recognizable set of failures, each with its own repair size:"],
+        list: [
+          "Missing or lifted shingles in a contained area: a section repair, priced by how many shingles or squares are involved and whether matching material exists.",
+          "Wind-creased or torn tabs across a slope: shingles that look present but have broken seal strips and fractured mats. Widespread creasing often pushes the scope from repair toward slope or full replacement.",
+          "Hail bruising and granule loss: functional damage is about fractured mats and shortened life, not just appearance. Extent across slopes decides repair versus replacement, and insurers test for it specifically.",
+          "Fallen limbs and punctures: decking, and sometimes rafters or trusses, join the scope. Structural damage is a different trade conversation and a larger quote.",
+          "Flashing, ridge caps, vents and gutters: storm-loosened components are frequently the actual leak source and should be itemized, not assumed.",
+          "Interior water damage: ceilings, insulation and walls are separate scope from the roof itself, whoever pays for them.",
+        ],
+      },
+      {
+        heading: "Matching, age and the repair-versus-replace line",
+        body: [
+          "On a newer roof with current shingles, a storm repair can match closely and stay contained. On an older, sun-faded roof with a discontinued color, new shingles will show, and some jurisdictions and policies have matching rules that affect the agreed scope. Brittleness matters too: lifting aged shingles to weave in a repair can crack the surrounding field, expanding the area until sound material is reached. That is how a modest-looking repair legitimately grows, and why quotes should explain the tie-in method.",
+          "Where damage is spread across slopes, or the roof was already near the end of its life, replacement becomes the honest scope and the pricing basis changes entirely, to squares, pitch, material and tear-off. Our [roof replacement cost factors](/resources/roof-replacement-cost-factors/) guide covers that basis, and [repair or replace](/resources/repair-or-replace-roof/) helps judge which side of the line a roof sits on. Be wary of both extremes after a storm: the contractor who wants to replace every roof on the street, and the one who offers a patch for a roof that is functionally finished.",
+        ],
+      },
+      {
+        heading: "Demand, timing and storm-season pricing",
+        body: [
+          "After a major hailstorm or hurricane, every roofer in the area is booked, materials move fast, and prices and schedules both reflect that demand. Out-of-area storm chasers arrive with high-pressure contracts, requests for large upfront payments, and warranties from companies that will not exist next year. The defenses are boring and effective: a local, verifiable business address, license or registration and insurance proof for your state, an itemized written scope, payment terms tied to progress rather than paid in full upfront, and time to read before signing. A legitimate contractor can explain a storm-season price; a chaser relies on you not asking.",
+          "Timing also interacts with insurance deadlines. Policies and states set windows for reporting storm damage, and waiting seasons to file can complicate a claim. Prompt documentation and inspection preserve your options even if you decide to pay for a small repair yourself rather than claim.",
+        ],
+      },
+      {
+        heading: "How insurance scope and repair cost interact",
+        body: [
+          "Where a claim is involved, there are effectively two documents: the contractor's quote and the insurer's scope of loss, and the repair proceeds smoothly when they describe the same work. Deductibles, including percentage wind and hail deductibles in some states, decide how much of the cost is yours before coverage responds. Actual cash value versus replacement cost terms decide whether depreciation is withheld and later recoverable. Supplements exist because hidden damage, such as decking found at tear-off, legitimately changes scope. Our [how roof insurance claims work](/resources/how-roof-insurance-claims-work/) guide explains the sequence, and a contractor experienced in documentation, dated photos, measurements and meeting the adjuster, makes that process materially easier.",
+          "One boundary to keep clear: in most states, only you, an attorney or a licensed public adjuster can negotiate the claim itself. A roofer can inspect, document and explain the damage, and should not be promising to waive your deductible or guaranteeing an approval. Those promises are red flags, and deductible-waiving schemes are illegal in many states.",
+        ],
+      },
+      {
+        heading: "Comparing storm repair quotes",
+        body: ["After a storm, compare scope before price:"],
+        list: [
+          "Dated photos of every slope and each damaged component.",
+          "Repair or replacement scope stated plainly, with the reasoning.",
+          "Materials named, including how matching will be handled.",
+          "Decking and structural terms if damage is found underneath.",
+          "Tarping and emergency work itemized separately from permanent repair.",
+          "Workmanship warranty in writing from a business you can find next year.",
+          "License or registration and liability insurance proof for your state.",
+          "No demand for full payment upfront, and no promise about your deductible.",
+        ],
+      },
+      {
+        heading: "Getting connected with a local roofer",
+        body: [
+          "Ridgewise Roofing is a referral service: we do not perform roofing work, and independent contractors in our network set their own prices and terms. Call (888) 856-2240 or send a request with your ZIP code, and we will connect you with an independent local [storm damage roof repair](/roofing-services/storm-damage-roof-repair/) contractor who can tarp, inspect, document and quote the permanent repair. For hail specifically, see [how to spot hail damage](/resources/how-to-spot-hail-damage-on-a-roof/) before the inspection, and for the general repair pricing picture, [roof repair cost factors](/resources/roof-repair-cost-factors/).",
+        ],
+      },
+    ],
+    whenToCall: [
+      "Shingles, caps or flashing are missing or in the yard.",
+      "Water is coming in after wind, hail or a fallen limb.",
+      "Gutters, vents or siding show hail dents and the roof needs checking.",
+      "An insurer needs dated photo documentation of storm damage.",
+      "A storm contractor is pressing for a signature or full payment upfront.",
+    ],
+    faqs: [
+      { q: "Should I tarp before or after calling insurance?", a: "Tarp first if water can get in, photograph before and after, and keep the receipt. Preventing further damage is expected, and reasonable mitigation is often reimbursed on covered claims." },
+      { q: "Will insurance pay for a full replacement?", a: "It depends on the damage extent, roof age and condition, and your policy terms, including deductible type and actual cash value versus replacement cost. Documentation and an agreed scope decide it, not a contractor's promise." },
+      { q: "Why do storm-season quotes run higher?", a: "Demand surges, schedules fill, and material supply tightens after major events. A local contractor should still itemize scope and explain pricing; pressure and full upfront payment are the warning signs, not the season itself." },
+      { q: "Can a few storm-damaged shingles just be repaired?", a: "Yes, if damage is contained, the surrounding shingles are sound and matching material is available. Widespread creasing, bruising or brittleness pushes the honest scope toward larger sections or replacement." },
+      { q: "What is a storm chaser and how do I avoid one?", a: "An out-of-area operator who follows storms, pressures quick signatures, asks for large upfront payments and disappears before warranty issues. Verify a local address, licensing and insurance, and get the scope in writing." },
+    ],
+    services: ["storm-damage-roof-repair", "hail-damage-roof-repair", "roof-insurance-claims"],
+    relatedArticles: ["how-roof-insurance-claims-work", "roof-checklist-after-hurricane", "roof-repair-cost-factors"],
+    published: "2026-12-30",
+    updated: "2026-12-30",
+    reviewedBy: null,
+  },
+  {
+    slug: "metal-roof-vs-shingles",
+    title: "Metal roof vs shingles: which suits your house",
+    seoTitle: "Metal Roof vs Shingles Compared",
+    metaDescription:
+      "Metal roof vs asphalt shingles on cost factors, lifespan, maintenance, hail, wind, fire, noise and resale, and how to decide for your climate and budget.",
+    category: "Replacement",
+    status: "PUBLISHED",
+    answer:
+      "Shingles cost less upfront, suit almost every roof shape and budget, and are repaired easily by any roofer. Metal costs more upfront, lasts substantially longer, sheds snow and resists fire and wind well when specified correctly, and asks less maintenance over its life. The right choice depends on how long you will own the home, your climate hazards, roof complexity and whether you value lowest first cost or lowest cost over decades. Compare itemized quotes for both on the same scope before deciding.",
+    sections: [
+      {
+        heading: "Upfront cost versus cost over time",
+        body: [
+          "On the day of installation, asphalt shingles are the lower-cost roof in almost every comparison, and architectural shingles are the value benchmark of residential roofing. Metal systems sit above them: exposed-fastener panels at the lower end of metal, standing seam higher, metal shingles higher still. Our [metal roof cost factors](/resources/metal-roof-cost-factors/) guide breaks down what moves a metal quote, and [roof replacement cost factors](/resources/roof-replacement-cost-factors/) covers the shared drivers, squares, pitch, tear-off and decking, that apply to both.",
+          "Over time the arithmetic reverses for many owners. A metal roof is bought for multi-decade service, while an asphalt roof will typically need replacement one or more times in the same span, each time with tear-off and disposal. If you expect to sell within a few years, the shingle roof's lower first cost usually wins and a sound, warrantied roof is what buyers and insurers ask about. If this is a long-term home, metal's avoided re-roofs and lower maintenance deserve a serious line in the comparison. Neither answer is universal, which is why honest contractors quote both when asked.",
+        ],
+      },
+      {
+        heading: "Lifespan and maintenance",
+        body: [
+          "Asphalt shingle life depends on the shingle class, attic ventilation, climate and installation quality; heat, sun and poor ventilation shorten it, and granule loss, curling and brittleness mark its end. Maintenance is modest but real: clearing valleys, checking boots and flashing, and replacing storm-damaged shingles. Repairs are straightforward and every roofer can do them, though matching aged shingles gets harder as colors fade and lines are discontinued.",
+          "Metal's lifespan is decided by gauge, finish, detailing and climate. Standing seam removes the exposed-fastener maintenance that corrugated systems carry, where washers age and screws need attention over the years. Sealant joints, closures and flashing details still age on any metal roof, and debris should not sit in valleys. Repairs need a roofer who works in metal; panel replacement and seam work are specialist tasks compared with swapping shingles. In exchange, the roof itself asks very little for a very long time.",
+        ],
+      },
+      {
+        heading: "Weather: hail, wind, fire, snow and sun",
+        body: [
+          "Hail is the most misunderstood comparison. Class 4 impact-resistant shingles are tested to resist fracture, and insurers in hail states often reward them. Metal rarely fractures under hail but can dent, which is usually cosmetic rather than functional, though policy language on cosmetic damage varies and is worth checking before you buy either roof in hail country. Our [are Class 4 shingles worth it](/resources/are-class-4-shingles-worth-it/) guide covers the shingle side.",
+          "Wind performance is about installation and fastening as much as material. Properly fastened metal, especially standing seam with correct clips and edge metal, performs very well in high wind, and modern architectural shingles with correct nailing and sealant activation are also rated for serious wind speeds. Fire favors metal and Class A shingle systems both; in wildfire country the whole assembly, vents and eaves included, matters, as our [wildfire-resistant roofing](/resources/wildfire-resistant-roofing/) guide explains. Snow sheds readily from metal, which protects the roof but can dump loads over entries without snow guards; shingles hold snow, which raises ice dam considerations in cold states. Metal's reflective finishes can reduce roof surface temperatures in hot climates, while shingle color choice does similar work at lower cost.",
+        ],
+      },
+      {
+        heading: "Weight, structure and roof shape",
+        body: [
+          "Both materials are light enough for typical residential framing, metal often lighter than shingles, which can matter on older structures or where an overlay is being considered. Shape is where they diverge. Shingles conform happily to cut-up roofs, dormers, turrets and low slopes within their rating. Metal panels are long and stiff: complex roofs need extensive formed trim, waste rises, and very low slopes restrict which profiles can be used at all. A simple gable or hip roof is metal's best case; a highly complex roof can make shingles the pragmatic choice regardless of lifespan preferences.",
+        ],
+      },
+      {
+        heading: "Noise, appearance and resale",
+        body: [
+          "Rain noise on metal over a solid deck with underlayment and insulated attic is comparable to shingles; the barn-roof reputation comes from metal over open framing. Appearance is a genuine fork: standing seam reads modern or farmhouse depending on the house, metal shingles imitate other materials closely, and architectural shingles are the familiar suburban default that HOAs are built around. Check HOA rules before falling in love with either. On resale, a newer roof of either type helps; metal can be a selling point in regions where buyers value longevity, while in others appraisers and buyers simply credit a sound roof. Insurers increasingly ask roof age, and a metal roof's age profile can help at renewal in some markets, but verify with your own insurer rather than assuming a discount.",
+        ],
+      },
+      {
+        heading: "How to decide, in order",
+        body: ["Work through these questions with quotes in hand:"],
+        list: [
+          "How long will you own the home? Short horizon favors shingles; decades favor metal.",
+          "What does your climate punish: hail, hurricane wind, wildfire, snow load, coastal salt or extreme sun?",
+          "How complex is the roof, and what does that do to each quote per square?",
+          "What do your HOA and insurer say about each option?",
+          "Are both quotes itemized on the same scope: tear-off, decking terms, underlayment, flashing, ventilation, warranty?",
+          "Which warranty, material and workmanship, can you actually read before signing?",
+        ],
+      },
+      {
+        heading: "Getting both options quoted",
+        body: [
+          "Ridgewise Roofing is a referral service: we do not perform roofing work, and independent contractors in our network set their own prices and terms. Call (888) 856-2240 or send a request with your ZIP code, and we will connect you with an independent local contractor who can quote [metal roofing](/roofing-services/roof-replacement/metal-roofing/) and [asphalt shingle roofing](/roofing-services/roof-replacement/asphalt-shingle-roofing/) on the same measured scope, so the comparison is specification against specification. If your current roof's remaining life is the real question, start with [how long does a roof last](/resources/how-long-does-a-roof-last/).",
+        ],
+      },
+    ],
+    whenToCall: [
+      "The current roof is near replacement and you are choosing materials.",
+      "You want metal and shingle quotes on the same measured scope.",
+      "Hail, wind, fire or snow performance is driving the decision.",
+      "HOA or insurer requirements need checking against each option.",
+      "Quotes for the two materials cannot be compared as written.",
+    ],
+    faqs: [
+      { q: "Is metal always more expensive than shingles?", a: "Upfront, yes in almost every like-for-like comparison, with exposed-fastener panels closest and standing seam or metal shingles higher. Over decades of ownership, avoided re-roofs can reverse the total." },
+      { q: "Which roof handles hail better?", a: "Class 4 shingles resist fracture and may earn insurance consideration in hail states. Metal usually dents rather than fractures, which is often cosmetic; check your policy's cosmetic-damage language either way." },
+      { q: "Can metal be installed over shingles?", a: "Often, over a single sound layer with correct underlayment where code allows. Tear-off costs more but exposes decking. The same question applies to a shingle overlay, with layer limits set by code." },
+      { q: "Will a metal roof hurt resale or break HOA rules?", a: "Some HOAs restrict materials or profiles, so check first. Where allowed, a sound newer roof of either type helps resale; metal's longevity is a plus in many markets but not a guaranteed premium." },
+      { q: "Which is easier to repair?", a: "Shingles, by a wide margin: any roofer can replace damaged shingles, though matching aged colors gets harder. Metal repairs need panel and seam skills, but a well-detailed metal roof needs them rarely." },
+    ],
+    services: ["metal-roofing", "asphalt-shingle-roofing", "roof-replacement"],
+    relatedArticles: ["metal-roof-cost-factors", "roof-replacement-cost-factors", "are-class-4-shingles-worth-it"],
+    published: "2026-12-30",
+    updated: "2026-12-30",
     reviewedBy: null,
   },
 ];

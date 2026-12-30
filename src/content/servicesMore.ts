@@ -12,7 +12,7 @@ export const servicesMore: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Emergency Ice Dam Removal & Roof Steaming Services",
     metaDescription:
-      "Safe steam ice dam removal for roofs and gutters. Prevent leaks, water backup & structural roof damage. Fast local dispatch with free estimates!",
+      "Safe steam ice dam removal for roofs and gutters. Prevent leaks, water backup & structural roof damage. Compare local quotes.",
     h1: "Ice dam removal and prevention",
     answer:
       "An ice dam forms when heat escaping into the attic melts snow higher on the roof and the water refreezes at the colder eaves. The ridge of ice backs water up under the shingles. Professionals remove dams with low-pressure steam, and prevention comes from air sealing, insulation, ventilation and an ice barrier membrane.",
@@ -66,7 +66,7 @@ export const servicesMore: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Asphalt Shingle Roofing Installation & Replacement",
     metaDescription:
-      "Professional asphalt shingle roof installation & replacement. 3-tab, architectural & luxury shingles from certified local contractors. Free estimates!",
+      "Asphalt shingle roof installation & replacement: 3-tab, architectural & luxury shingles from independent local contractors. Compare local quotes.",
     h1: "Asphalt shingle roofing",
     answer:
       "Architectural (dimensional) asphalt shingles are the most common roof on American homes because they balance cost, appearance and wind performance. Choose by your climate: a high wind rating with enhanced nailing on the coasts and Plains, algae-resistant granules in humid regions, and a color that suits your attic and any HOA rules.",
@@ -150,7 +150,7 @@ export const servicesMore: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Metal Roofing Installation & Repair | Standing Seam",
     metaDescription:
-      "Expert metal roof installation, standing seam & corrugated panel repairs. Long-lasting, energy-efficient roofing from licensed local pros. Free quotes!",
+      "Metal roof installation, standing seam & corrugated panel repairs from independent local contractors. Compare local quotes.",
     h1: "Metal roofing",
     answer:
       "A standing seam metal roof uses concealed clips and raised seams, resists high wind, sheds snow, reflects heat and can last 40 years or more. Exposed-fastener panels cost less but need screws re-checked over time. Near salt water, ask for aluminum or a coastal-rated finish and stainless fasteners.",
@@ -227,7 +227,7 @@ export const servicesMore: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Flat Roof Repair & Replacement | TPO, EPDM & Mod Bit",
     metaDescription:
-      "Commercial & residential flat roof repair. TPO, EPDM rubber, modified bitumen & membrane coatings. Stop pooling water & flat roof leaks. Free estimate!",
+      "Flat roof repair: TPO, EPDM rubber, modified bitumen & membrane coatings for pooling water & flat roof leaks. Compare local quotes.",
     h1: "Flat and low-slope roof repair",
     answer:
       "Flat and low-slope roofs need membranes, not shingles: modified bitumen, EPDM rubber, TPO or similar systems. Most failures come from ponding water, open seams and flashing at walls. A roofer repairs seams and flashing, or replaces the membrane with better drainage.",
@@ -270,7 +270,7 @@ export const servicesMore: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Silicone & Reflective Roof Coating Restoration",
     metaDescription:
-      "Extend your roof life with silicone and acrylic elastomeric roof coatings. Waterproof, UV-reflective coating systems applied by local experts. Free quotes!",
+      "Extend your roof life with silicone and acrylic elastomeric roof coatings: waterproof, UV-reflective systems from independent local contractors. Compare quotes.",
     h1: "Silicone and reflective roof coatings",
     answer:
       "A roof coating is a fluid-applied membrane, usually silicone or acrylic, rolled or sprayed over a sound flat or metal roof. It seals small cracks and fasteners and reflects sunlight. It doesn't fix a roof with wet insulation or failed decking; that has to be repaired first.",
@@ -306,9 +306,9 @@ export const servicesMore: Service[] = [
     shortName: "Roof inspection",
     category: "inspection",
     status: "PUBLISHED",
-    seoTitle: "Professional Roof Inspection Services | Free Report",
+    seoTitle: "Roof Inspection Services | Photo Reports",
     metaDescription:
-      "Comprehensive roof inspections for storm damage, real estate transactions & insurance claims. Detailed photo reports from licensed roofers. Free quote!",
+      "Roof inspections for storm damage, real estate transactions & insurance claims, with detailed photo reports from independent local roofers. Compare quotes.",
     h1: "Roof inspection",
     answer:
       "A roof inspection checks every slope, the flashing, vents, gutters and the attic underside, then reports condition, damage and remaining life with photos. Homeowners order them after storms, before insurance renewals, before winter or hurricane season, and when buying or selling a house.",
@@ -323,7 +323,7 @@ export const servicesMore: Service[] = [
       { title: "Report", body: "You get photos, condition notes and an estimate of remaining life." },
       { title: "Recommendations", body: "Repairs are prioritized, with an honest call on whether replacement is near." },
     ],
-    costFactors: ["Free storm inspections vs. paid written reports", "Roof size and height", "Drone or ladder access", "Detailed reports for real estate or insurance", "Attic access"],
+    costFactors: ["Storm inspections vs. paid written reports", "Roof size and height", "Drone or ladder access", "Detailed reports for real estate or insurance", "Attic access"],
     faqs: [
       { q: "How often should I get my roof inspected?", a: "Once a year and after any major storm is a good rule, ideally before your region's hardest season: hurricane season on the coasts, winter in snow country, or spring hail season on the Plains." },
       { q: "Are free roof inspections legitimate?", a: "Many roofers inspect for free after storms. Treat the findings as a starting point and get a second opinion before signing a contract for a full replacement." },
@@ -346,7 +346,7 @@ export const servicesMore: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Roof Maintenance & Roof Cleaning Services Near You",
     metaDescription:
-      "Prevent costly leaks with scheduled roof maintenance, debris clearing, flashing resealing & moss removal. Keep your roof warranty valid. Free estimates!",
+      "Scheduled roof maintenance, debris clearing, flashing resealing & moss removal to help prevent leaks. Compare local quotes.",
     h1: "Roof maintenance and cleaning",
     answer:
       "Roof maintenance means clearing leaves and needles from valleys and gutters, replacing aging pipe boots, resealing exposed fasteners and flashing, and soft-washing algae or removing moss. A yearly visit before your region's hardest season catches small problems before storms or snow do.",
@@ -384,7 +384,7 @@ export const servicesMore: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Attic & Roof Ventilation Installation and Repair",
     metaDescription:
-      "Lower cooling costs and prevent roof rot with balanced ridge vents, soffit vents & solar attic fans. Quality installation by local pros. Free estimates!",
+      "Balanced ridge vents, soffit vents & solar attic fans installed by independent local contractors. Compare local quotes.",
     h1: "Attic and roof ventilation",
     answer:
       "Good attic ventilation pulls outside air in at the soffits and exhausts it at the ridge, which keeps the roof deck cooler in summer and drier and colder in winter. Poor ventilation bakes shingles in hot climates, feeds condensation and ice dams in cold ones, and can void parts of shingle warranties.",
@@ -422,7 +422,7 @@ export const servicesMore: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Roof Flashing & Chimney Leak Repair Contractors",
     metaDescription:
-      "Stop difficult chimney leaks, step flashing failures & valley water intrusion. Precision metal flashing repair and counter-flashing resealing. Free quote!",
+      "Chimney leaks, step flashing failures & valley water intrusion: metal flashing repair and counter-flashing resealing. Compare local quotes.",
     h1: "Flashing and chimney leak repair",
     answer:
       "Flashing is the metal or membrane that seals the joints where a roof meets a chimney, wall, dormer or pipe. When it rusts, pulls loose or was only caulked, water gets in. Proper repair replaces it with step flashing and counterflashing, not more sealant.",
@@ -460,7 +460,7 @@ export const servicesMore: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Skylight Leak Repair & Replacement Services Near You",
     metaDescription:
-      "Fix leaking skylights or install energy-efficient new skylights. Flashing kit replacement, dome resealing & expert installation by local roofers. Free quotes!",
+      "Fix leaking skylights or install new ones: flashing kit replacement, dome resealing & installation by independent local roofers. Compare quotes.",
     h1: "Skylight repair and replacement",
     answer:
       "Most skylight leaks come from the flashing around the unit rather than the glass. A roofer re-flashes the skylight with a manufacturer kit, or replaces an old or cracked unit, ideally during a roof replacement when the flashing is open anyway.",
@@ -498,7 +498,7 @@ export const servicesMore: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Fascia, Soffit & Roof Decking Repair Contractors",
     metaDescription:
-      "Repair rotten fascia boards, damaged soffit vents & sagging plywood roof decking. Protect your eaves and gutters from water damage. Free estimates!",
+      "Repair rotten fascia boards, damaged soffit vents & sagging roof decking. Connect with independent local contractors and compare quotes.",
     h1: "Fascia, soffit and decking repair",
     answer:
       "Fascia boards and the roof edge rot when water gets behind gutters or there's no drip edge, and soffits are a common entry point for squirrels, rats, raccoons and birds. Repair replaces rotted wood, adds drip edge and closes openings with vented soffit so the attic still breathes.",

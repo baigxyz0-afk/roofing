@@ -20,9 +20,9 @@ const core: Service[] = [
     shortName: "Roof repair",
     category: "repair",
     status: "PUBLISHED",
-    seoTitle: "Roof Repair Services Near You | Free Quotes & Fast Fix",
+    seoTitle: "Roof Repair Services Near You | Compare Local Quotes",
     metaDescription:
-      "Need roof repair near you? Connect with licensed, insured local roofers for emergency leak repairs, missing shingles & storm damage. Get a free estimate!",
+      "Need roof repair near you? Connect with independent local roofers for leak repairs, missing shingles & storm damage. Compare local quotes.",
     h1: "Roof repair",
     answer:
       "Most residential roof repairs are specific and small: replacing shingles that blew off, resealing or replacing flashing, swapping a cracked pipe boot, or cutting out a soft section of decking. A roofer inspects the whole roof and the attic first, names the cause and quotes the repair before starting.",
@@ -77,7 +77,7 @@ const core: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Roof Leak Repair Near You | Fast Leak Detection & Fix",
     metaDescription:
-      "Stop active roof leaks fast. Connect with local roofing specialists for emergency leak detection, pipe boot fixes & ceiling damage repair. Free quotes!",
+      "Stop active roof leaks. Connect with local roofing contractors for leak detection, pipe boot fixes & ceiling damage repair. Compare local quotes.",
     h1: "Roof leak detection and repair",
     answer:
       "Most roof leaks come from penetrations and transitions, not open shingles: pipe boots, valley flashing, wall and chimney flashing, skylights and vents. A roofer traces water from the stain back up the decking to its entry point, then repairs that detail.",
@@ -130,9 +130,9 @@ const core: Service[] = [
     shortName: "Emergency tarping",
     category: "repair",
     status: "PUBLISHED",
-    seoTitle: "Emergency Roof Repair & 24/7 Tarping | Fast Dispatch",
+    seoTitle: "Emergency Roof Repair & Tarping | Local Roofers",
     metaDescription:
-      "Need emergency roof repair or tarping right now? 24/7 dispatch for severe leaks, storm blow-offs & fallen limbs. Connect with immediate local roofers!",
+      "Need emergency roof repair or tarping? Connect with independent local roofers for severe leaks, storm blow-offs & fallen limbs. Timing depends on the contractor and conditions.",
     h1: "Emergency roof repair and tarping",
     answer:
       "An emergency roof visit stops water from getting in: the roofer secures a tarp over the damaged area, battens it down so wind can't peel it off, and photographs the damage for your insurance claim. Permanent repairs follow once the weather and the claim allow.",
@@ -181,9 +181,9 @@ const core: Service[] = [
     shortName: "Storm damage",
     category: "storm",
     status: "PUBLISHED",
-    seoTitle: "Storm Damage Roof Repair Near You | 24/7 Emergency Help",
+    seoTitle: "Storm Damage Roof Repair Near You | Local Contractors",
     metaDescription:
-      "Fast storm damage roof repair near you. Expert inspections, emergency tarping, insurance documentation & wind-lifted shingle repairs. Free estimates!",
+      "Storm damage roof repair near you: inspections, emergency tarping, insurance documentation & wind-lifted shingle repairs. Compare local quotes.",
     h1: "Storm damage roof repair",
     answer:
       "After a storm, a roofer checks for hail bruising, creased or missing shingles, lifted flashing, damaged vents and impact from limbs, then documents it with dated photos. Minor damage is repaired; widespread damage on a covered loss usually means a claim and a full replacement.",
@@ -232,9 +232,9 @@ const core: Service[] = [
     shortName: "Hail damage",
     category: "storm",
     status: "PUBLISHED",
-    seoTitle: "Hail Damage Roof Repair Near You | Free Storm Inspection",
+    seoTitle: "Hail Damage Roof Repair Near You | Local Contractors",
     metaDescription:
-      "Need hail damage roof repair near you? Get a free storm damage roof inspection for bruised shingles, dented vents & insurance claims. Fast local pros!",
+      "Need hail damage roof repair near you? Independent local roofers inspect bruised shingles, dented vents & storm damage for insurance documentation. Compare quotes.",
     h1: "Hail damage roof inspection and repair",
     answer:
       "Hail damages asphalt shingles by bruising the mat and knocking off granules, which shortens the roof's life even when nothing leaks. A roofer checks test squares on each slope, the soft metals and the ridge to judge whether damage is isolated or widespread enough for replacement.",
@@ -285,7 +285,7 @@ const core: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Wind & Hurricane Roof Damage Repair | Fast Response",
     metaDescription:
-      "Expert wind damage roof repair for lifted shingles, torn decking & storm blow-offs. Connect with local licensed roofers for fast repairs & free quotes!",
+      "Wind damage roof repair for lifted shingles, torn decking & storm blow-offs. Connect with independent local roofers and compare quotes.",
     h1: "Hurricane and wind damage roof repair",
     answer:
       "Wind damages roofs from the edges in: it lifts shingle tabs, breaks the seal strips, peels ridge caps and can pull decking at the eaves and gables. Repair means replacing what blew off, re-sealing lifted shingles and, in coastal high-wind zones, meeting stricter code and inspection requirements.",
@@ -336,7 +336,7 @@ const core: Service[] = [
     status: "PUBLISHED",
     seoTitle: "Roof Insurance Claim | Roof Damage Insurance Claim Help",
     metaDescription:
-      "Filing a roof insurance claim after storm damage? Learn the claim process, deductible rules, and get a free inspection report with photos.",
+      "Filing a roof insurance claim after storm damage? Learn the claim process and deductible rules, and get an inspection report with photos from a local contractor.",
     h1: "Roof insurance claim inspections",
     answer:
       "A roofer's job in an insurance claim is to document the damage, meet the adjuster on the roof, and provide a repair or replacement scope. You file the claim and deal with your insurer, or hire a licensed public adjuster; in most states a contractor isn't allowed to negotiate the claim for you.",
@@ -366,7 +366,7 @@ const core: Service[] = [
       "Upgrades you choose beyond the approved scope",
     ],
     faqs: [
-      { q: "How do I file a roof damage insurance claim?", a: "Start with a free pre-claim inspection from a licensed roofer to photograph and document all storm, hail, or wind damage. Then contact your insurance company to file the claim, provide the storm date, and have your roofer present during the adjuster's inspection." },
+      { q: "How do I file a roof damage insurance claim?", a: "Start with a pre-claim inspection from a local roofer to photograph and document all storm, hail, or wind damage. Then contact your insurance company to file the claim, provide the storm date, and have your roofer present during the adjuster's inspection." },
       { q: "Does homeowners insurance pay for a full roof replacement?", a: "Yes, if storm, wind, or hail damage is severe or widespread enough that repairs cannot restore the roof to code, most standard homeowners policies cover full replacement cost minus your deductible." },
       { q: "What's the difference between replacement cost and actual cash value?", a: "A replacement-cost policy pays to replace the roof, usually releasing withheld depreciation after the work is done. An actual-cash-value policy pays the depreciated value, so an older roof may pay out much less." },
       { q: "What if my claim is denied?", a: "Ask for the denial in writing with the reasons, request a re-inspection if you have new evidence, or consult a licensed public adjuster or attorney. Your state insurance department can also explain your options." },
@@ -389,9 +389,9 @@ const core: Service[] = [
     shortName: "Roof replacement",
     category: "replacement",
     status: "PUBLISHED",
-    seoTitle: "Roof Replacement Contractors Near You | Free Estimates",
+    seoTitle: "Roof Replacement Contractors Near You | Compare Quotes",
     metaDescription:
-      "Find trusted roof replacement contractors near you. Compare quotes for architectural shingles, metal & tile roofs. Fully licensed & insured. Get a quote!",
+      "Find roof replacement contractors near you and compare itemized quotes for architectural shingles, metal & tile roofs from independent local contractors.",
     h1: "Roof replacement",
     answer:
       "A roof replacement tears off the old roofing down to the deck, replaces damaged decking, installs new underlayment, drip edge, flashing and vents, and then the new roof covering. Most single-family homes are re-roofed in one to three days, depending on size, material and weather.",

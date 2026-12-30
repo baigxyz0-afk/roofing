@@ -6,7 +6,7 @@ export const dates = {
   site: "2026-10-05",
   services: "2026-10-05",
   locations: "2026-10-05",
-  guides: "2026-10-05",
+  guides: "2026-12-30",
   legal: "2026-10-05",
 };
 
@@ -70,7 +70,7 @@ export const landingPages: LandingPage[] = [
     signs: ["Missing or creased shingles", "Dented gutters and vents", "Limbs on the roof"],
     expect: ["Quick questions by phone", "A roofer serving your ZIP", "Inspection and a written report"],
     faqs: [{ q: "Can the roofer pay my deductible?", a: "No. Paying the deductible is your obligation, and several states, including Texas, Colorado and Minnesota, prohibit contractors from waiving or rebating it." }],
-    kw: { "hail": "Hail damage? Get a free roof inspection", "hurricane": "Hurricane roof damage? Get it tarped and inspected", "insurance": "Roof insurance claim? Start with an inspection" },
+    kw: { "hail": "Hail damage? Get your roof inspected", "hurricane": "Hurricane roof damage? Get it tarped and inspected", "insurance": "Roof insurance claim? Start with an inspection" },
   },
   {
     slug: "roof-replacement",

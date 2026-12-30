@@ -33,7 +33,7 @@ export const site = {
 
 export const availability = site.emergency247
   ? "Emergency calls answered 24/7"
-  : "Same-day inspections when a roofer is available";
+  : "Inspections scheduled with local roofers";
 
 export const BRAND_PROMISE =
   "One call connects you with an independent local roofing contractor who serves your ZIP code.";

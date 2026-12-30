@@ -474,7 +474,7 @@ export const cityServices: CityService[] = [
     serviceSlug: "hail-damage-roof-repair",
     status: "PUBLISHED",
     h1: "Hail damage roof repair in Katy",
-    seoTitle: "Hail Damage Roof Repair in Katy, TX | Free Inspection",
+    seoTitle: "Hail Damage Roof Repair in Katy, TX | Local Contractors",
     metaDescription:
       "Hail damage on Katy roofs: inspections after spring storms, insurance claims, HOA approval and upgrading to Class 4 shingles. Connect with a licensed roofer.",
     answer:
@@ -493,7 +493,7 @@ export const cityServices: CityService[] = [
     serviceSlug: "wind-damage-roof-repair",
     status: "PUBLISHED",
     h1: "Hurricane and wind damage roof repair in Galveston",
-    seoTitle: "Hurricane Roof Repair in Galveston, TX | Fast 24/7 Help",
+    seoTitle: "Hurricane Roof Repair in Galveston, TX | Local Roofers",
     metaDescription:
       "Hurricane & wind damage roof repair on Galveston Island: emergency dry-in, windstorm certification for TWIA & inspections from licensed local roofers.",
     answer:
@@ -514,7 +514,7 @@ export const cityServices: CityService[] = [
     h1: "Storm and tree damage roof repair in Spring and The Woodlands",
     seoTitle: "Storm & Tree Damage Roof Repair, Spring TX | Fast Pros",
     metaDescription:
-      "Emergency tree limb and storm roof repair in Spring, TX: emergency tarping, decking repair, insurance documentation & fast local roofing dispatch.",
+      "Emergency tree limb and storm roof repair in Spring, TX: emergency tarping, decking repair and insurance documentation from independent local roofers.",
     answer:
       "In Spring and The Woodlands, storm damage usually means trees. Tall pines snap or uproot in tropical storms and severe thunderstorms and land on roofs. A roofer coordinates with the tree service, tarps the opening, documents the damage and rebuilds decking, rafters and shingles.",
     localAngle: [
