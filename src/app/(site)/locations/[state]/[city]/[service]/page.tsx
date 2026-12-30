@@ -50,10 +50,10 @@ export async function generateMetadata({ params }: P) {
   if (g) {
     const label = `${g.c.name}, ${g.st.abbr}`;
     const baseTitle = `${g.s.name} in ${label}`;
-    const seoTitle = buildSeoTitle(baseTitle, ["Free Estimates", "Fast Local Pros", "Free Quotes", "Local Pros"]);
-    let desc = `Need ${g.s.name.toLowerCase()} in ${label}? Connect with licensed, insured local roofers for fast leak repairs, storm damage & full replacements. Free estimates!`;
+    const seoTitle = buildSeoTitle(baseTitle, ["Compare Local Quotes", "Local Contractors", "Compare Quotes", "Local Pros"]);
+    let desc = `Need ${g.s.name.toLowerCase()} in ${label}? Connect with independent local roofers for leak repairs, storm damage & replacements. Compare local quotes.`;
     if (desc.length > 158) {
-      desc = `Need ${g.s.name.toLowerCase()} in ${label}? Licensed, insured local roofers for leak repairs & storm damage. Get a free estimate today!`;
+      desc = `Need ${g.s.name.toLowerCase()} in ${label}? Independent local roofers for leak repairs & storm damage. Compare local quotes.`;
     }
     return pageMeta({
       title: seoTitle,
