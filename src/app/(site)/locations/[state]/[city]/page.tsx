@@ -8,7 +8,7 @@ import { pageMeta, buildSeoTitle } from "@/lib/seo";
 import { routes } from "@/lib/routes";
 import { createLinker } from "@/lib/linker";
 import { graph, ids, pageGraph } from "@/lib/schema";
-import { availability } from "@/content/site";
+import { availability, site } from "@/content/site";
 import { Hero } from "@/components/Hero";
 import { Chip, FaqList, Glance, JsonLd } from "@/components/ui";
 import { Icon } from "@/components/icons";
@@ -38,10 +38,10 @@ export async function generateMetadata({ params }: P) {
     const st = getState(p.state)!;
     const label = `${g.name}, ${st.abbr}`;
     const baseTitle = `Roofing Companies in ${label}`;
-    const seoTitle = buildSeoTitle(baseTitle, ["Free Estimates", "Fast Repairs", "Free Quotes", "Local Pros"]);
-    let desc = `Find roofing companies in ${label}. Licensed, insured contractors for leak repairs, storm damage & replacements. Free estimates!`;
+    const seoTitle = buildSeoTitle(baseTitle, ["Compare Local Quotes", "Local Contractors", "Compare Quotes", "Local Pros"]);
+    let desc = `Find roofing companies in ${label}. Independent local contractors for leak repairs, storm damage & replacements. Compare local quotes.`;
     if (desc.length > 158) {
-      desc = `Roofing companies in ${label}: licensed, insured contractors for leak repairs, storm damage & replacements. Free estimates!`;
+      desc = `Roofing companies in ${label}: independent local contractors for leak repairs, storm damage & replacements. Compare quotes.`;
     }
     return pageMeta({
       title: seoTitle,
@@ -54,10 +54,10 @@ export async function generateMetadata({ params }: P) {
   const c = getCity(p.state, p.city)!;
   const label = cityLabel(c);
   const baseTitle = `Roofing Companies in ${label}`;
-  const seoTitle = buildSeoTitle(baseTitle, ["Free Estimates", "Fast Repairs", "Free Quotes", "Local Pros"]);
-  let desc = `Find roofing companies in ${label}. Licensed, insured contractors for leak repairs, storm damage & replacements. Free estimates!`;
+  const seoTitle = buildSeoTitle(baseTitle, ["Compare Local Quotes", "Local Contractors", "Compare Quotes", "Local Pros"]);
+  let desc = `Find roofing companies in ${label}. Independent local contractors for leak repairs, storm damage & replacements. Compare local quotes.`;
   if (desc.length > 158) {
-    desc = `Roofing companies in ${label}: licensed, insured contractors for leak repairs, storm damage & replacements. Free estimates!`;
+    desc = `Roofing companies in ${label}: independent local contractors for leak repairs, storm damage & replacements. Compare quotes.`;
   }
   return pageMeta({
     title: seoTitle,
@@ -89,15 +89,15 @@ export default async function CityPage({ params }: P) {
   const commercialFaqs = [
     {
       q: `How much does roof repair or replacement cost in ${c.name}, ${st.abbr}?`,
-      a: `Roof repair in ${c.name} typically costs between $350 and $1,500 depending on the damage, while complete roof replacement ranges from $7,500 to $18,000+. Local contractors in our network offer free on-site inspections and written estimates.`,
+      a: `It depends on the job: a repair quote is set by the cause and size of the damage, roof pitch and access, whether decking is soft, and how closely new shingles can match. A replacement quote is set by roof size in squares, pitch, material, tear-off layers, decking and code items. Each independent contractor sets its own price, so compare itemized written quotes. Our roof repair and roof replacement cost factors guides explain each driver.`,
     },
     {
       q: `How quickly can an emergency roofer arrive in ${c.name}?`,
-      a: `Emergency leak and storm damage requests are handled 24/7. Verified local roofers provide same-day emergency tarping across ${c.name} to stop active leaks and secure your roof deck.`,
+      a: `Call ${site.phone} or send a request and we will connect you with an independent roofer serving ${c.name}. How fast they can attend depends on the contractor, the weather and storm demand; emergency tarping is arranged directly with the contractor.`,
     },
     {
       q: `Are ${c.name} roofing contractors licensed and insured?`,
-      a: `Yes. Independent contractors in our network serving ${cityLabel(c)} maintain full general liability and workers' compensation coverage to protect you and your property.`,
+      a: `Roofers in our network are independent businesses. Licensing and registration rules vary by state and city, so ask any contractor for proof of the license or registration your state requires and proof of liability insurance before work begins.`,
     },
     ...(c.faqs ?? []),
   ];
@@ -110,7 +110,7 @@ export default async function CityPage({ params }: P) {
         eyebrow={`${c.county} County · ${cityLabel(c)}`}
         title={`Roofing companies in ${cityLabel(c)}`}
         lead={<p>{c.intro}</p>}
-        facts={[availability, "Licensed & Insured Local Pros", "Free Estimates & Inspection", `Neighborhoods: ${c.areas.slice(0, 3).join(", ")}`]}
+        facts={[availability, "Independent local contractors", "Compare local quotes", `Neighborhoods: ${c.areas.slice(0, 3).join(", ")}`]}
         aside={
           <div className="rounded-2xl bg-ink-soft p-6 ring-1 ring-white/10">
             <p className="font-serif text-xl font-semibold">Areas in {c.name}</p>
@@ -174,6 +174,7 @@ export default async function CityPage({ params }: P) {
             />
 
             <FaqList faqs={commercialFaqs} title={`${c.name} roofing FAQ`} />
+            <p className="mt-4 text-sm text-muted">What sets the price: see our <Link href={routes.guide("roof-repair-cost-factors")} className="link">roof repair cost factors</Link> and <Link href={routes.guide("roof-replacement-cost-factors")} className="link">roof replacement cost factors</Link> guides.</p>
 
             {guides.length > 0 && (
               <div>
