@@ -32,10 +32,10 @@ function hazardsLine(risks: string[]) {
 export async function generateMetadata({ params }: P) {
   const st = getState((await params).state)!;
   const baseTitle = `Roofing Contractors in ${st.name}`;
-  const seoTitle = buildSeoTitle(baseTitle, ["Free Estimates", "Fast 24/7 Pros", "Free Quotes", "Local Pros"]);
-  let desc = `Find licensed, insured roofing contractors in ${st.name}. Expert roof repair, storm damage restoration & full replacement across our network. Free estimates!`;
+  const seoTitle = buildSeoTitle(baseTitle, ["Compare Local Quotes", "Local Contractors", "Compare Quotes", "Local Pros"]);
+  let desc = `Find independent local roofing contractors in ${st.name} for roof repair, storm damage help & full replacement. Compare local quotes.`;
   if (desc.length > 158) {
-    desc = `Licensed, insured roofing contractors in ${st.name}. Expert roof repair, storm damage & full replacement across our network. Free quotes!`;
+    desc = `Independent local roofing contractors in ${st.name} for roof repair, storm damage & replacement. Compare local quotes.`;
   }
   return pageMeta({
     title: seoTitle,
@@ -71,11 +71,11 @@ export default async function StatePage({ params }: P) {
   const commercialStateFaqs = [
     {
       q: `How much does roof replacement cost in ${st.name}?`,
-      a: `In ${st.name}, roof replacement typically costs between $6,500 and $16,500 for asphalt shingles on an average-sized home. Premium materials like standing seam metal, clay or concrete tile can range from $15,000 to $35,000+. Factors include roof pitch, tear-off layers, decking condition, and local permit fees. Network contractors provide free, itemized estimates.`,
+      a: `There is no single price for a roof replacement in ${st.name}: the quote is set by roof size in squares, pitch and complexity, the material chosen (architectural shingles sit at the lower end of the common options; standing seam metal and tile sit higher), tear-off layers, decking condition, code items such as ice barrier and drip edge, permits, and demand after storms. Each independent contractor sets its own price, so compare itemized written quotes line by line. Our roof replacement cost factors guide explains each driver.`,
     },
     {
       q: `Are roofing contractors in ${st.name} licensed and insured?`,
-      a: `Yes. Independent roofing contractors in our ${st.name} network carry mandatory general liability insurance and workers' compensation coverage to protect homeowners against property damage or accidents during construction.`,
+      a: `Roofers in our network are independent businesses. Licensing and registration rules vary by state and city, so ask any contractor for proof of the license or registration your state requires and proof of liability insurance before work begins.`,
     },
     {
       q: `Does homeowners insurance cover roof damage in ${st.name}?`,
@@ -83,7 +83,7 @@ export default async function StatePage({ params }: P) {
     },
     {
       q: `How do I request emergency roof repair in ${st.name}?`,
-      a: `Call ${site.phone} anytime 24/7. We route your call immediately to independent roofers serving your ZIP code for rapid leak tarping and emergency repairs.`,
+      a: `Call ${site.phone} or send a request and we will connect you with an independent roofer serving your ZIP code. Response time depends on the contractor, the weather and storm demand; emergency tarping is arranged directly with the contractor.`,
     },
     ...(st.faqs ?? []),
   ];
@@ -96,7 +96,7 @@ export default async function StatePage({ params }: P) {
         eyebrow={`${st.region} · ${st.name}`}
         title={`Roofing help in ${st.name}`}
         lead={<p>{st.intro}</p>}
-        facts={[availability, "Licensed & Insured Contractors", "Free Upfront Estimates", cov ? `${cov.zips.toLocaleString("en-US")} covered ZIPs` : "Network coverage varies"]}
+        facts={[availability, "Independent local contractors", "Compare local quotes", cov ? `${cov.zips.toLocaleString("en-US")} covered ZIPs` : "Network coverage varies"]}
         aside={
           <div className="rounded-2xl bg-ink-soft p-6 ring-1 ring-white/10">
             <ZipChecker dark />
@@ -234,6 +234,7 @@ export default async function StatePage({ params }: P) {
       <section className="bg-white py-14">
         <div className="container-x max-w-4xl">
           <FaqList faqs={commercialStateFaqs} title={`${st.name} roofing FAQ`} />
+            <p className="mt-4 text-sm text-muted">What sets the price: see our <Link href={routes.guide("roof-repair-cost-factors")} className="link">roof repair cost factors</Link> and <Link href={routes.guide("roof-replacement-cost-factors")} className="link">roof replacement cost factors</Link> guides.</p>
         </div>
       </section>
       <CtaBand title={`Need a roofer in ${st.name}?`} />
