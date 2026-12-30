@@ -41,21 +41,21 @@ export function GeneratedCityPage({ c, st }: { c: GeneratedCity; st: State }) {
   const faqs = [
     {
       q: `How much does roof repair or replacement cost in ${c.name}?`,
-      a: `Roof repair in ${c.name} typically costs between $350 and $1,500 depending on the damage and materials. Full roof replacement generally ranges from $7,500 to $18,000+ based on roof pitch, square footage, and shingle type. Local contractors in our network provide free, no-obligation upfront estimates.`,
+      a: `It depends on the job: a repair quote is set by the cause and size of the damage, pitch and access, decking condition and shingle matching. A replacement quote is set by roof size in squares, pitch, material, tear-off layers and code items. Each independent contractor sets its own price, so compare itemized written quotes. Our roof repair and roof replacement cost factors guides explain each driver.`,
     },
     {
       q: `How quickly can an emergency roofer arrive in ${c.name}?`,
-      a: `Emergency roof repair requests are answered 24/7. When sudden leaks, storm damage, or fallen limbs threaten your home, local roofers serving ${c.name} offer same-day emergency tarping and dispatch to secure your roof.`,
+      a: `Call ${site.phone} or send a request and we will connect you with an independent roofer serving ${c.name}. How fast they can attend depends on the contractor, the weather and storm demand; emergency tarping is arranged directly with the contractor.`,
     },
     {
       q: `Are the roofers in ${c.name} licensed and insured?`,
-      a: `Yes. Independent contractors in our ${st.name} network carry general liability insurance and workers' compensation coverage to protect homeowners and property throughout ${c.county} County.`,
+      a: `Roofers in our network are independent businesses. Licensing and registration rules vary by state and city, so ask any contractor for proof of the license or registration your state requires and proof of liability insurance before work begins.`,
     },
     {
       q: `Does homeowners insurance cover storm and roof damage in ${c.name}?`,
       a: `Most standard homeowners policies cover sudden storm, hail, wind, and tree impact damage. Contractors in our network can inspect and document storm damage with dated photos and meet with your insurance adjuster on site.`,
     },
-    { q: `Which ZIP codes in ${c.name} are covered?`, a: `Covered ZIP codes in ${c.name} include: ${c.zips.join(", ")}. Call ${site.phone} to connect with a verified local roofing pro.` },
+    { q: `Which ZIP codes in ${c.name} are covered?`, a: `Covered ZIP codes in ${c.name} include: ${c.zips.join(", ")}. Call ${site.phone} to connect with an independent local roofing contractor.` },
     ...(c.nearbyCovered.length
       ? [{ q: `What areas are covered near ${c.name}?`, a: list(c.nearbyCovered.slice(0, 6).map((n) => `${n.name}, ${n.miles} miles away (${n.zips} ZIP${n.zips === 1 ? "" : "s"})`)) + "." }]
       : []),
@@ -68,7 +68,7 @@ export function GeneratedCityPage({ c, st }: { c: GeneratedCity; st: State }) {
   return (
     <main id="main">
       <JsonLd data={graph(pageGraph({ path, name: `Roof Repair & Replacement in ${label}`, description: intro, crumbs, faqs, about: [placeId], extra: [place] }))} />
-      <Hero crumbs={crumbs} eyebrow={`${c.county} County · ${st.name}`} title={`Roofing companies in ${label}`} lead={<p>{intro}</p>} facts={[availability, "Licensed & Insured Local Pros", "Free Estimates & Inspection", `${c.zips.length} covered ZIP${c.zips.length === 1 ? "" : "s"}`]} />
+      <Hero crumbs={crumbs} eyebrow={`${c.county} County · ${st.name}`} title={`Roofing companies in ${label}`} lead={<p>{intro}</p>} facts={[availability, "Independent local contractors", "Compare local quotes", `${c.zips.length} covered ZIP${c.zips.length === 1 ? "" : "s"}`]} />
       <section className="py-14">
         <div className="container-x grid gap-10 lg:grid-cols-[minmax(0,1fr)_340px]">
           <div className="min-w-0 space-y-10">
@@ -136,6 +136,7 @@ export function GeneratedCityPage({ c, st }: { c: GeneratedCity; st: State }) {
             </div>
 
             <FaqList faqs={faqs} title={`${c.name} coverage`} />
+            <p className="mt-4 text-sm text-muted">What sets the price: see our <Link href={routes.guide("roof-repair-cost-factors")} className="link">roof repair cost factors</Link> and <Link href={routes.guide("roof-replacement-cost-factors")} className="link">roof replacement cost factors</Link> guides.</p>
 
             <div className="flex flex-wrap gap-2">
               {services.map((s) => (

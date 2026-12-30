@@ -44,15 +44,15 @@ export function GeneratedCityServicePage({ c, st, s, siblingsWithPage }: { c: Ge
   const faqs = [
     {
       q: `How much does ${s.name.toLowerCase()} cost in ${c.name}?`,
-      a: `The cost of ${s.name.toLowerCase()} in ${c.name} varies based on roof square footage, pitch, and materials. Minor repairs start around $350-$1,200, while complete replacements range from $7,500 to $16,000+. Independent local contractors provide free upfront written estimates.`,
+      a: `The cost of ${s.name.toLowerCase()} in ${c.name} is set by the scope of the damage or work, roof size, pitch and access, materials, decking condition and any code or permit items. Smaller, contained jobs sit at the lower end; work involving tear-off, decking or premium materials sits higher. Each independent contractor sets its own price, so compare itemized written quotes. Our cost factors guides explain what drives repair and replacement quotes.`,
     },
     {
       q: `How fast can I get ${s.shortName?.toLowerCase() ?? s.name.toLowerCase()} service in ${label}?`,
-      a: `Emergency roof leaks and storm damage requests are prioritized for same-day dispatch and emergency tarping across ${c.zips.join(", ")}. Standard inspections and consultations are typically scheduled within 24 to 48 hours.`,
+      a: `Call ${site.phone} or send a request and we will connect you with an independent roofer serving ${c.zips.join(", ")}. Timing depends on the contractor, the weather and storm demand; emergency tarping is arranged directly with the contractor.`,
     },
     {
       q: `Are ${label} roofing contractors licensed and insured?`,
-      a: `Yes. Contractors in our network serving ${c.name} carry general liability and workers' compensation coverage, ensuring verified protection for your home and property.`,
+      a: `Roofers in our network are independent businesses. Licensing and registration rules vary by state and city, so ask any contractor for proof of the license or registration your state requires and proof of liability insurance before work begins.`,
     },
     {
       q: `Does insurance pay for ${s.name.toLowerCase()} in ${st.name}?`,
@@ -62,7 +62,7 @@ export function GeneratedCityServicePage({ c, st, s, siblingsWithPage }: { c: Ge
       q: `What does a roofer check during a ${s.name.toLowerCase()} visit in ${c.name}?`, 
       a: `The roofer walks every slope, checks shingles, flashing, vents and the decking underneath, looks in the attic for leaks or daylight, and photographs everything. You get a written scope with the damage, the fix and the price before any work starts.`, 
     },
-    { q: `What ZIP codes in ${label} are covered for ${s.shortName?.toLowerCase() ?? s.name.toLowerCase()}?`, a: `Covered ZIP codes in ${c.name}: ${c.zips.join(", ")}. Call ${site.phone} or request a free estimate online.` },
+    { q: `What ZIP codes in ${label} are covered for ${s.shortName?.toLowerCase() ?? s.name.toLowerCase()}?`, a: `Covered ZIP codes in ${c.name}: ${c.zips.join(", ")}. Call ${site.phone} or request service online to compare local quotes.` },
     ...(nearSame.length ? [{ q: `Where else nearby is ${s.shortName?.toLowerCase() ?? s.name.toLowerCase()} available?`, a: list(nearSame.map((p) => `${p.name} (${p.miles} mi)`)) + "." }] : []),
   ];
 
@@ -88,7 +88,7 @@ export function GeneratedCityServicePage({ c, st, s, siblingsWithPage }: { c: Ge
   return (
     <main id="main">
       <JsonLd data={graph(pageGraph({ path, name: `${s.name} in ${label}`, description: intro, type: "ItemPage", crumbs, faqs, about: [`${site.url}${path}#service`], extra: [node] }))} />
-      <Hero crumbs={crumbs} eyebrow={`${parent ? parent.name : "Roofing"} · ${c.county} County`} title={`${s.name} in ${label}`} lead={<p>{intro}</p>} service={s.slug} facts={[availability, "Licensed & Insured Local Pros", "Free Upfront Estimates", `${c.zips.length} covered ZIP${c.zips.length === 1 ? "" : "s"}`]} />
+      <Hero crumbs={crumbs} eyebrow={`${parent ? parent.name : "Roofing"} · ${c.county} County`} title={`${s.name} in ${label}`} lead={<p>{intro}</p>} service={s.slug} facts={[availability, "Independent local contractors", "Compare local quotes", `${c.zips.length} covered ZIP${c.zips.length === 1 ? "" : "s"}`]} />
       <section className="py-14">
         <div className="container-x grid gap-10 lg:grid-cols-[minmax(0,1fr)_340px]">
           <div className="min-w-0 space-y-10">
@@ -136,6 +136,7 @@ export function GeneratedCityServicePage({ c, st, s, siblingsWithPage }: { c: Ge
             )}
 
             <FaqList faqs={faqs} title={`${s.shortName ?? s.name} in ${c.name}`} />
+            <p className="mt-4 text-sm text-muted">What sets the price: see our <Link href={routes.guide("roof-repair-cost-factors")} className="link">roof repair cost factors</Link> and <Link href={routes.guide("roof-replacement-cost-factors")} className="link">roof replacement cost factors</Link> guides.</p>
 
             <div className="flex flex-wrap gap-2">
               {others.map((o) => (
