@@ -23,9 +23,9 @@ import { beforeAfter } from "@/content/beforeAfter";
 import { RoofCheck } from "@/components/RoofCheck";
 import { LoopVideo } from "@/components/LoopVideo";
 
-const title = "Roof Repair & Replacement Near Me | Licensed & Insured";
+const title = "Roof Repair & Replacement Near Me | Local Contractors";
 const description =
-  "Need local roofers? Connect with licensed, insured contractors for emergency leak repairs, hail & storm damage or roof replacement. Free $0 estimates nationwide!";
+  "Need local roofers? Connect with independent local roofing contractors for leak repairs, hail & storm damage or roof replacement. Compare local quotes nationwide.";
 
 export const metadata = pageMeta({ title, description, path: "/" });
 
